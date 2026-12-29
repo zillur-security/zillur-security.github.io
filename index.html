@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zillur Rahman's Web Security Learning Portfolio">
+    <title>Zillur Rahman | Web Security Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #243247;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #10243e;
+            color: white;
+            padding: 22px 7%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 14px;
+        }
+
+        .hero {
+            background: #17395f;
+            color: white;
+            padding: 75px 7%;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 7vw, 52px);
+            margin-bottom: 10px;
+        }
+
+        .hero h2 {
+            color: #83c5ff;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #e0eaf5;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 11px 22px;
+            background: #70b9f5;
+            color: #10243e;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        main {
+            max-width: 1050px;
+            margin: auto;
+            padding: 45px 7%;
+        }
+
+        section {
+            margin-bottom: 48px;
+        }
+
+        .section-title {
+            color: #102f50;
+            font-size: 27px;
+            margin-bottom: 18px;
+        }
+
+        .about {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 15px #10243e12;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            border-radius: 10px;
+            border-top: 4px solid #328bd0;
+            box-shadow: 0 3px 15px #10243e12;
+        }
+
+        .card h3 {
+            color: #17395f;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 14px;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #e0edf9;
+            color: #17395f;
+            padding: 7px 13px;
+            border-radius: 20px;
+            margin: 5px 4px 5px 0;
+            font-size: 14px;
+        }
+
+        footer {
+            background: #10243e;
+            color: #dce8f5;
+            text-align: center;
+            padding: 25px 10px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 500px) {
+            nav {
+                align-items: flex-start;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 12px;
+            }
+
+            .hero {
+                padding-top: 55px;
+                padding-bottom: 55px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">Zillur Rahman</div>
+        <div>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+        </div>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Zillur Rahman</h1>
+    <h2>Web Security Learner</h2>
+    <p>
+        Ethical Security Practice | Vulnerability Analysis |
+        Web Application Security
+    </p>
+    <a class="button" href="#projects">Explore My Projects</a>
+</div>
+
+<main>
+
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about">
+            <p>
+                I am learning web security and ethical penetration
+                testing. I practice security analysis in authorized
+                environments and focus on understanding web
+                vulnerabilities and security improvements.
+            </p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">Security Projects</h2>
+
+        <div class="projects">
+            <div class="card">
+                <h3>SQL Injection Training Lab</h3>
+                <p>
+                    A local Python and SQLite lab for understanding
+                    SQL injection risks and secure query practices.
+                </p>
+                <a href="projects/sqli-lab.html">View Project Details →</a>
+            </div>
+
+            <div class="card">
+                <h3>Session Security Lab</h3>
+                <p>
+                    Practical exercises on session creation,
+                    rotation and expiration.
+                </p>
+                <a href="projects/session-lab.html">View Project Details →</a>
+            </div>
+
+            <div class="card">
+                <h3>HTTP Security Analysis</h3>
+                <p>
+                    Learning about HTTP response headers,
+                    cookie attributes and server responses.
+                </p>
+                <a href="projects/http-analysis.html">View Project Details →</a>
+            </div>
+
+            <div class="card">
+                <h3>Python Security Tools</h3>
+                <p>
+                    Small Python tools developed for
+                    security learning and local analysis.
+                </p>
+                <a href="projects/python-tools.html">View Project Details →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Learning & Skills</h2>
+        <div class="skills">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>Linux</span>
+            <span>Termux</span>
+            <span>HTTP</span>
+            <span>Web Security</span>
+            <span>HTML</span>
+            <span>CSS</span>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Zillur Rahman | Web Security Portfolio</p>
+    <p>Learning, Practicing and Improving</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Security Tools | Zillur Rahman</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fc;
+            color: #344054;
+            line-height: 1.8;
+        }
+        header {
+            background: #10263f;
+            color: white;
+            padding: 35px 7%;
+        }
+        header h1 { font-size: 2.2rem; }
+        header p { color: #d5e3f2; }
+        main {
+            max-width: 900px;
+            margin: 45px auto;
+            padding: 0 22px;
+        }
+        a { color: #246b9b; font-weight: bold; }
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 25px 0;
+            border-left: 6px solid #3993c9;
+            border-radius: 14px;
+        }
+        h2 { color: #173b5e; }
+        .tag {
+            display: inline-block;
+            background: #e3effb;
+            color: #173b5e;
+            padding: 6px 12px;
+            margin: 5px;
+            border-radius: 6px;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #10263f;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Python Security Tools</h1>
+    <p>Authentication | Password Hashing | Cookie Analysis</p>
+</header>
+
+<main>
+    <p><a href="../index.html">← Back to Portfolio</a></p>
+
+    <section class="card">
+        <h2>Project Overview</h2>
+        <p>
+            A collection of small Python-based security learning
+            tools developed in Termux. These exercises explore
+            password authentication and HTTP cookie attributes.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Tool 01: Authentication Lab</h2>
+        <p>
+            A local demonstration of password hashing and
+            authentication verification.
+        </p>
+        <ul>
+            <li>Random salt generation using Python secrets.</li>
+            <li>PBKDF2-HMAC with SHA-256.</li>
+            <li>200,000 iterations in this demonstration.</li>
+            <li>Constant-time hash comparison using hmac.compare_digest.</li>
+            <li>Tests for correct password, wrong password, and wrong username.</li>
+        </ul>
+        <a href="auth-lab-code.html">View Source Code →</a>
+    </section>
+
+    <section class="card">
+        <h2>Tool 02: Cookie Security Analyzer</h2>
+        <p>
+            A small Python utility that examines selected attributes
+            in a sample HTTP cookie string.
+        </p>
+        <ul>
+            <li>Cookie name identification.</li>
+            <li>HttpOnly attribute detection.</li>
+            <li>Secure attribute detection.</li>
+            <li>SameSite value identification.</li>
+            <li>Path attribute detection.</li>
+        </ul>
+        <a href="cookie-analyzer-code.html">View Source Code →</a>
+    </section>
+
+    <section class="card">
+        <h2>Technologies Used</h2>
+        <span class="tag">Python</span>
+        <span class="tag">hashlib</span>
+        <span class="tag">secrets</span>
+        <span class="tag">hmac</span>
+        <span class="tag">HTTP Cookies</span>
+        <span class="tag">Termux</span>
+    </section>
+
+    <section class="card">
+        <h2>Project Scope and Limitations</h2>
+        <p>
+            These are educational local demonstrations, not
+            production-ready security products. The cookie analyzer
+            checks selected attributes in a simple sample string.
+            It does not perform a complete cookie security audit.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>Web Security Learning Portfolio | Zillur Rahman</p>
+</footer>
+
+</body>
+</html>

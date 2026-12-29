@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication Lab Source Code | Zillur Rahman</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 30px 7%;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #172033;
+        }
+        main {
+            max-width: 900px;
+            margin: auto;
+        }
+        h1 { color: #12345a; }
+        pre {
+            background: #101827;
+            color: #e5e7eb;
+            padding: 20px;
+            border-radius: 10px;
+            overflow-x: auto;
+            white-space: pre;
+        }
+        code { font-family: monospace; }
+        a { color: #1769aa; }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Authentication Lab – Source Code</h1>
+    <p>Python | PBKDF2-HMAC-SHA256 | Password Verification</p>
+
+    <h2>Project Description</h2>
+    <p>
+        This educational Python tool demonstrates password hashing,
+        random salt generation, and password verification.
+    </p>
+
+    <h2>Python Source Code</h2>
+
+<pre><code>import secrets
+import hashlib
+import hmac
+import getpass
+
+ITERATIONS = 200000
+
+def create_password_hash(password):
+    salt = secrets.token_bytes(16)
+
+    password_hash = hashlib.pbkdf2_hmac(
+        "sha256",
+        password.encode(),
+        salt,
+        ITERATIONS
+    )
+
+    return salt, password_hash
+
+
+def authenticate(supplied_password, salt, stored_hash):
+    supplied_hash = hashlib.pbkdf2_hmac(
+        "sha256",
+        supplied_password.encode(),
+        salt,
+        ITERATIONS
+    )
+
+    return hmac.compare_digest(stored_hash, supplied_hash)
+
+
+print("=== Authentication Security Lab ===")
+
+password = getpass.getpass("Create demo password: ")
+
+salt, stored_hash = create_password_hash(password)
+
+print("\nPassword hash created successfully.")
+
+attempt = getpass.getpass("Enter password to verify: ")
+
+if authenticate(attempt, salt, stored_hash):
+    print("Authentication successful.")
+else:
+    print("Authentication failed.")</code></pre>
+
+    <p>
+        <strong>Note:</strong>
+        This is an educational demonstration, not a production
+        authentication system.
+    </p>
+
+    <p><a href="../index.html">← Back to Portfolio</a></p>
+</main>
+</body>
+</html>
+HTML 

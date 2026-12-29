@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Session Security Lab | Zillur Rahman</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fc;
+            color: #344054;
+            line-height: 1.8;
+        }
+        header {
+            background: #10263f;
+            color: white;
+            padding: 35px 7%;
+        }
+        header h1 { font-size: 2.2rem; }
+        header p { color: #d5e3f2; }
+        main {
+            max-width: 900px;
+            margin: 45px auto;
+            padding: 0 22px;
+        }
+        a { color: #246b9b; font-weight: bold; }
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 25px 0;
+            border-left: 6px solid #3993c9;
+            border-radius: 14px;
+        }
+        h2 { color: #173b5e; }
+        .tag {
+            display: inline-block;
+            background: #e3effb;
+            color: #173b5e;
+            padding: 6px 12px;
+            margin: 5px;
+            border-radius: 6px;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #10263f;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Session Security Lab</h1>
+    <p>Python | Session Lifecycle | Local Security Learning Project</p>
+</header>
+
+<main>
+    <p><a href="../index.html">← Back to Portfolio</a></p>
+
+    <section class="card">
+        <h2>Project Overview</h2>
+        <p>
+            A local Python-based simulation for understanding
+            web session security concepts, including session creation,
+            session rotation after login, validation, and expiration.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Learning Objectives</h2>
+        <ul>
+            <li>Understand how session identifiers are generated.</li>
+            <li>Practice session rotation after login.</li>
+            <li>Invalidate an old session identifier.</li>
+            <li>Validate session existence and expiration.</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>Implementation Details</h2>
+        <ul>
+            <li>Python secrets module for session ID generation.</li>
+            <li>In-memory dictionary for session storage.</li>
+            <li>60-second session lifetime in the demonstration.</li>
+            <li>Old session invalidation during login.</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>Technologies Used</h2>
+        <span class="tag">Python</span>
+        <span class="tag">Secrets</span>
+        <span class="tag">Time</span>
+        <span class="tag">Termux</span>
+        <span class="tag">Session Security</span>
+    </section>
+
+    <section class="card">
+        <h2>Project Scope and Limitation</h2>
+        <p>
+            This is an educational, in-memory simulation.
+            It demonstrates selected session security concepts
+            and is not a production-ready authentication system.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>Web Security Learning Portfolio | Zillur Rahman</p>
+</footer>
+
+</body>
+</html>

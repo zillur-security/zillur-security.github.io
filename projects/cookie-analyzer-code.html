@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Analyzer Source Code | Zillur Rahman</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 30px 7%;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #172033;
+        }
+        main {
+            max-width: 900px;
+            margin: auto;
+        }
+        h1 { color: #12345a; }
+        pre {
+            background: #101827;
+            color: #e5e7eb;
+            padding: 20px;
+            border-radius: 10px;
+            overflow-x: auto;
+            white-space: pre;
+        }
+        code { font-family: monospace; }
+        a { color: #1769aa; }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Cookie Security Analyzer – Source Code</h1>
+    <p>Python | HTTP Cookies | Security Attribute Analysis</p>
+
+    <h2>Project Description</h2>
+    <p>
+        This educational Python utility examines selected
+        attributes in a sample HTTP cookie string.
+    </p>
+
+    <h2>Python Source Code</h2>
+
+<pre><code>def analyze_cookie(header):
+    parts = [part.strip() for part in header.split(";")]
+
+    name = parts[0].split("=", 1)[0]
+
+    attributes = {
+        part.split("=", 1)[0].lower()
+        for part in parts[1:]
+    }
+
+    print("\n=== Cookie Security Analysis ===")
+    print("Cookie Name:", name)
+
+    print(
+        "HttpOnly:",
+        "Present" if "httponly" in attributes else "Absent"
+    )
+
+    print(
+        "Secure:",
+        "Present" if "secure" in attributes else "Absent"
+    )
+
+    same_site = next(
+        (
+            part.split("=", 1)[1]
+            for part in parts[1:]
+            if part.lower().startswith("samesite=")
+        ),
+        "Not specified"
+    )
+
+    print("SameSite:", same_site)
+
+    print(
+        "Path:",
+        "Present" if "path" in attributes else "Absent"
+    )
+
+
+if __name__ == "__main__":
+    sample_cookie = (
+        "demo_session=REDACTED; "
+        "HttpOnly; Secure; SameSite=Lax; Path=/"
+    )
+
+    analyze_cookie(sample_cookie)</code></pre>
+
+    <p>
+        <strong>Note:</strong>
+        This is a simple educational analyzer. It does not
+        perform a complete cookie security audit.
+    </p>
+
+    <p><a href="../index.html">← Back to Portfolio</a></p>
+</main>
+</body>
+</html> 

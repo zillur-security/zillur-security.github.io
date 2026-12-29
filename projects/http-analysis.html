@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTTP Security Analysis | Zillur Rahman</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fc;
+            color: #344054;
+            line-height: 1.8;
+        }
+        header {
+            background: #10263f;
+            color: white;
+            padding: 35px 7%;
+        }
+        header h1 { font-size: 2.2rem; }
+        header p { color: #d5e3f2; }
+        main {
+            max-width: 900px;
+            margin: 45px auto;
+            padding: 0 22px;
+        }
+        a { color: #246b9b; font-weight: bold; }
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 25px 0;
+            border-left: 6px solid #3993c9;
+            border-radius: 14px;
+        }
+        h2 { color: #173b5e; }
+        .tag {
+            display: inline-block;
+            background: #e3effb;
+            color: #173b5e;
+            padding: 6px 12px;
+            margin: 5px;
+            border-radius: 6px;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #10263f;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HTTP Security Analysis</h1>
+    <p>HTTP Headers | Cookie Review | Response Analysis</p>
+</header>
+
+<main>
+    <p><a href="../index.html">← Back to Portfolio</a></p>
+
+    <section class="card">
+        <h2>Project Overview</h2>
+        <p>
+            A practical web security learning exercise involving
+            HTTP response headers, cookie attributes, and HTTP
+            403 response analysis.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>HTTP Security Header Review</h2>
+        <ul>
+            <li>X-Frame-Options: SAMEORIGIN</li>
+            <li>X-Content-Type-Options: nosniff</li>
+            <li>Referrer-Policy: same-origin</li>
+            <li>Content-Security-Policy: Present</li>
+            <li>Permissions-Policy: Present</li>
+            <li>Strict-Transport-Security: Not found in the observed response</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>Cookie Security Review</h2>
+        <ul>
+            <li>Observed cookies: route, __cflb, _cfuvid</li>
+            <li>HttpOnly: Present on __cflb and _cfuvid</li>
+            <li>Secure: Present on __cflb and _cfuvid</li>
+            <li>SameSite: None on __cflb</li>
+            <li>Application authentication session security remains unverified.</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>HTTP 403 Response Analysis</h2>
+        <p>
+            An HTTP 403 response served by Cloudflare was observed.
+            Possible explanations include security filtering,
+            bot protection, request reputation, or application
+            access policy.
+        </p>
+        <p>
+            The exact blocking reason was not established.
+            No bypass attempt was performed, and no vulnerability
+            was confirmed.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Assessment Limitations</h2>
+        <p>
+            The recorded headers came from an observed HTTP 403
+            response. They do not establish the complete security
+            configuration of the normal application response.
+            HTTP 403 alone is not evidence of a vulnerability.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Technologies and Concepts</h2>
+        <span class="tag">HTTP</span>
+        <span class="tag">HTTPS</span>
+        <span class="tag">Security Headers</span>
+        <span class="tag">Cookies</span>
+        <span class="tag">Cloudflare</span>
+        <span class="tag">Termux</span>
+    </section>
+</main>
+
+<footer>
+    <p>Web Security Learning Portfolio | Zillur Rahman</p>
+</footer>
+
+</body>
+</html>
